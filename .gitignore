@@ -1,0 +1,15 @@
+# Registros de teclado e arquivos sensíveis
+log.txt
+*.log
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arquivos de ambiente/editor
+.DS_Store
+.vscode/
